@@ -1,20 +1,20 @@
 {
-  "name": "aioprometheus",
-  "package": "aioprometheus",
-  "version": "1.0.0",
-  "title": "مكتبة aioprometheus — مكتبة aioprometheus للغة APL للغة APL",
-  "description": "مكتبة aioprometheus للغة APL. كلمات عربية للغة APL تلف حزمة aioprometheus.",
-  "entry": "aioprometheus_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioprometheus"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioprometheus"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioprometheus"
+ "name": "aioprometheus",
+ "package": "aioprometheus",
+ "version": "1.0.0",
+ "title": "مكتبة aioprometheus للغة APL",
+ "description": "مكتبة aioprometheus للغة APL. كلمات عربية للغة APL تلف حزمة aioprometheus.",
+ "entry": "aioprometheus_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioprometheus"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioprometheus"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioprometheus"
 }
